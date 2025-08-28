@@ -1,0 +1,20 @@
+.to-do-list {
+  width: 100%;
+  list-style: none;
+  margin: 2rem;
+  padding: 0;
+}
+
+.to-do-list li {
+  border: 1px solid #ccc;
+  margin: 1rem 0;
+  padding: 1rem;
+}
+
+.title {
+  text-align: center;
+}
+
+.CreateTask {
+  align-items: center;
+}
